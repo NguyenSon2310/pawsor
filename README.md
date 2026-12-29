@@ -29,13 +29,19 @@ Macchiato, Pumpkin và Otta có cả bản 2D lẫn 3D.
 
 - **Đáp lại bạn**: bé chạy theo con trỏ, phản ứng khi bạn click, cuộn chuột, và gõ bàn phím tí hon theo nhịp bạn gõ.
 - **Vuốt ve**: rê chuột qua lại trên đầu, bé nhắm mắt nghiêng đầu theo tay bạn.
-- **Chơi với nhau**: thêm bé thứ hai, các bé tìm nhau đập tay hoặc rượt nhau.
+- **Nhớ cả đàn**: mở lại app là các bé bạn đã thêm về đủ, đúng đồ, đúng cỡ.
 - **Nhắc bạn nghỉ**: canh giờ Pomodoro, giơ bảng nhắc nghỉ mắt và uống nước.
 - **Thay đồ theo mùa**: nón Noel dịp Giáng sinh, áo dài khăn đóng dịp Tết.
 - **Tiếng gõ phím**: phím cơ, phím êm, creamy và vài tiếng khác, chỉnh được âm lượng. Mặc định tắt.
 - **Không làm phiền**: tự tránh đi khi bạn mở app toàn màn hình.
 
 App chỉ biết có một phím được nhấn, không biết phím nào.
+
+## Các bé chơi với nhau
+
+<img src="brand/games.webp" alt="12 trò: nhảy cừu, chồng tháp, cõng nhau, húc bụng, oẳn tù tì, ngã domino, chuyền cuộn len, đèn xanh đèn đỏ, rượt nhau, nối đuôi nhau, làn sóng, đập tay" width="860" />
+
+Có hai bé trở lên là các bé tự rủ nhau chơi khi bạn để yên một lúc. Muốn xem ngay thì mở bảng điều khiển, vào trang Trò chơi và bấm một trong 12 trò. Hai bé chơi được 11 trò, từ ba bé thì thêm trò nối đuôi nhau. Đông hơn năm bé thì tự chia nhóm.
 
 ## Cài đặt
 
@@ -63,13 +69,19 @@ Macchiato, Pumpkin and Otta come in 2D and in 3D.
 
 - **Answer you**: they run after the pointer, react to clicks and scrolling, and type along on a tiny keyboard.
 - **Like to be stroked**: move the mouse to and fro over a pet's head and it shuts its eyes and leans into your hand.
-- **Play together**: add a second pet and they meet for a high five or chase one another.
+- **Come back together**: start the app again and every pet you had added returns, in the same clothes and size.
 - **Remind you to rest**: a Pomodoro timer, and a little sign when it is time to rest your eyes or drink water.
 - **Dress for the season**: a Santa hat at Christmas, an ao dai and a wound headdress at Tet, the Vietnamese New Year.
 - **Typing sounds**: clicky, soft, creamy and a few more, with a volume of their own. Off by default.
 - **Keep out of the way**: they step aside when an app fills the screen.
 
 The app only knows that a key was pressed, never which one.
+
+## Games they play together
+
+<img src="brand/games.webp" alt="12 games: leapfrog, tower, piggyback, belly bump, rock paper scissors, dominoes, pass the yarn, red light green light, chase, train, the wave, high five" width="860" />
+
+Two or more pets start a game by themselves when you leave them alone for a while. To see one right away, open the control panel, go to the Games page and pick one of the 12. Two pets can play 11 of them, and the train takes three. More than five split into groups.
 
 ## Install
 
